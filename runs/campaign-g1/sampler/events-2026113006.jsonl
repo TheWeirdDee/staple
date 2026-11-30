@@ -1,0 +1,10 @@
+{"t":1796018789526,"event":"disconnected","error":"no close frame received or sent"}
+{"t":1796018790895,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1796018793240,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1796018797591,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1796018805960,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1796018822323,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1796018852696,"event":"connected"}
+{"t":1796019503046,"event":"connected"}
+{"t":1796020139910,"event":"connected"}
+{"t":1796020799787,"event":"connected"}
