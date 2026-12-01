@@ -1,0 +1,3 @@
+{"t":1796080246755,"service":"watcher","event":"start"}
+{"t":1796080246757,"service":"sampler","event":"start"}
+{"t":1796080246759,"service":"keeper","event":"start"}
