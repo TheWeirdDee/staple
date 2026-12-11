@@ -1,0 +1,10 @@
+{"t":1796978038453,"event":"start","coin":"PURR/USDC","network":"testnet","depth":10,"version":1}
+{"t":1796978038894,"event":"connected"}
+{"t":1796978719297,"event":"connected"}
+{"t":1796979081390,"event":"disconnected","error":"no close frame received or sent"}
+{"t":1796979082780,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1796979085192,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1796979089586,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1796979097996,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1796979114383,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1796979144789,"event":"connected"}
