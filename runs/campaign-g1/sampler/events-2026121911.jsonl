@@ -1,0 +1,8 @@
+{"t":1797678568847,"event":"connected"}
+{"t":1797679243478,"event":"connected"}
+{"t":1797679872102,"event":"connected"}
+{"t":1797680492140,"event":"disconnected","error":"no close frame received or sent"}
+{"t":1797680493385,"event":"connected"}
+{"t":1797681121330,"event":"connected"}
+{"t":1797681536608,"event":"disconnected","error":"no close frame received or sent"}
+{"t":1797681538111,"event":"connected"}
