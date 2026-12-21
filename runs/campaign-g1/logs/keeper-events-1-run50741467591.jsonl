@@ -1,0 +1,92 @@
+{"t":1797850292501,"kind":"recovery","recovered":true,"live":0,"outcomes":0}
+{"t":1797850292686,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797850597330,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797850897412,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797851197399,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797851497412,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797851797470,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797851927516,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797851932477,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797851937482,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797851945669,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797851962069,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797852102278,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797852402398,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797852702430,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797853002430,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797853302436,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797853602499,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797853902548,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797854202512,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797854502602,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797854802563,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797855102617,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797855402664,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797855702678,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797855827698,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797855832697,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797855837731,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797855846063,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797856007335,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797856307316,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797856607356,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797856907448,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797857207515,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797857507538,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797857807504,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797858107530,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797858407550,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797858707619,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797859007653,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797859307667,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797859607731,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797859907710,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797860007731,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797860012701,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797860017702,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797860025886,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797860042065,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797860212288,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797860512363,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797860812426,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797861112530,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797861412570,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797861712581,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797862012618,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797862312633,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797862612761,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797862912746,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797863212794,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797863252725,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797863512814,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797863727796,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797863732801,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797863737806,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797863745995,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797863762222,"kind":"step_error","error":"Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nURL: https://testnet-rpc.elysium.kinetiq.xyz\nRequest body: {\"method\":\"eth_call\",\"params\":[{\"data\":\"0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\",\"to\":\"0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\"},\"latest\"]}\n \nRaw Call Arguments:\n  to:    0xb040b0e560e7103abb7f89b190a2fe0cd161fd3b\n  data:  0x55a17aba0000000000000000000000000000000000000000000000000000000000000001\n \nContract Call:\n "}
+{"t":1797863817417,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797864117498,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797864417516,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797864717558,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797865017583,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797865317688,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797865617735,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797865917763,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797866217741,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797866517822,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797866817796,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797867117892,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797867417874,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797867717909,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797868017962,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797868318070,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797868618056,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797868918142,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797869218109,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797869518160,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797869818190,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797870118221,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797870418319,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797870718370,"kind":"rate_limit","used":0,"cap":10000,"placementsAllowed":true}
+{"t":1797870726974,"kind":"shutdown","signal":"SIGTERM"}
+{"t":1797870727005,"kind":"shutdown","signal":"SIGTERM"}
