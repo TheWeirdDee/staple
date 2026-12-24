@@ -1,0 +1,31 @@
+{"t":1798070852212,"event":"connected"}
+{"t":1798071482283,"event":"connected"}
+{"t":1798072159461,"event":"connected"}
+{"t":1798072824615,"event":"connected"}
+{"t":1798073309337,"event":"disconnected","error":"no close frame received or sent"}
+{"t":1798073310667,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073312999,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073317317,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073325669,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073342013,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073372409,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073402795,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073433122,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073463314,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073493642,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073524018,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073554351,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073584743,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073615133,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073645513,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073675907,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073706256,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073736588,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073766923,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073797270,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073827591,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073857779,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073888134,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073918459,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073948785,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
+{"t":1798073979149,"event":"disconnected","error":"server rejected WebSocket connection: HTTP 502"}
