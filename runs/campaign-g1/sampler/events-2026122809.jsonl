@@ -1,0 +1,8 @@
+{"t":1798448401411,"event":"start","coin":"PURR/USDC","network":"testnet","depth":10,"version":1}
+{"t":1798448401749,"event":"connected"}
+{"t":1798449041389,"event":"connected"}
+{"t":1798449648025,"event":"connected"}
+{"t":1798450027344,"event":"disconnected","error":"no close frame received or sent"}
+{"t":1798450028651,"event":"connected"}
+{"t":1798450724448,"event":"connected"}
+{"t":1798451364992,"event":"connected"}
