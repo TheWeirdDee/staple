@@ -1,2 +1,6 @@
-{"t":1798603240211,"event":"connected"}
-{"t":1798603852643,"event":"connected"}
+{"t":1798604123065,"event":"start","coin":"PURR/USDC","network":"testnet","depth":10,"version":1}
+{"t":1798604123410,"event":"connected"}
+{"t":1798604739706,"event":"connected"}
+{"t":1798605410893,"event":"connected"}
+{"t":1798606051986,"event":"connected"}
+{"t":1798606723804,"event":"connected"}
